@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Writer & School Supplies | الكاتب العمومي والأدوات المدرسية</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Inter:wght@300;400;600&display=swap');
+        :root {
+            --font-ar: 'Cairo', sans-serif;
+            --font-fr: 'Inter', sans-serif;
+        }
+        body { transition: all 0.3s ease; }
+        .lang-ar { font-family: var(--font-ar); }
+        .lang-fr { font-family: var(--font-fr); }
+    </style>
+</head>
+<body class="lang-ar bg-gray-50 text-gray-800">
+
+    <!-- Header / Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600 tracking-wide" id="logo">
+                <span class="text-amber-500">Al-Khatib</span> Services
+            </div>
+            
+            <!-- Language Switcher Button -->
+            <button onclick="toggleLanguage()" id="langBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-4 py-2 rounded-lg transition flex items-center gap-2 cursor-pointer">
+                <i class="fa-solid fa-globe"></i>
+                <span>Français</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-20">
+        <div class="container mx-auto px-4 text-center max-w-3xl">
+            <h1 id="heroTitle" class="text-4xl md:text-5xl font-bold mb-6 leading-tight">الكاتب العمومي والأدوات المدرسية</h1>
+            <p id="heroDesc" class="text-xl opacity-90 mb-8">شريككم الموثوق لصياغة الوثائق القانونية والقضائية، وتوفير كافة المستلزمات المدرسية بجودة عالية.</p>
+            <a href="https://wa.me/212636573018" target="_blank" class="inline-flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white font-bold text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                <span id="ctaText">تواصل معنا عبر واتساب</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Main Content / Services -->
+    <main class="container mx-auto px-4 py-16">
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            
+            <!-- Service 1: Legal Writing -->
+            <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition border border-gray-100 flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-amber-100 rounded-xl flex items-center justify-center text-amber-600 text-2xl mb-6">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h2 id="srv1Title" class="text-2xl font-bold mb-4">تحرير الوثائق القانونية والقضائية</h2>
+                    <p id="srv1Desc" class="text-gray-600 mb-6 leading-relaxed">
+                        نقدم خدمات صياغة احترافية لجميع طلباتكم القانونية، الشكايات، العقود، والوثائق الموجهة للمحاكم والإدارات العمومية بكل دقة وسرية.
+                    </p>
+                </div>
+                <a href="https://wa.me/212636573018" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-gray-100 hover:bg-green-500 hover:text-white text-gray-700 font-semibold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span class="orderBtnText" id="orderBtn1">اطلب وثيقتك الآن</span>
+                </a>
+            </div>
+
+            <!-- Service 2: School Supplies -->
+            <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition border border-gray-100 flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 text-2xl mb-6">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h2 id="srv2Title" class="text-2xl font-bold mb-4">بيع الأدوات والمستلزمات المدرسية</h2>
+                    <p id="srv2Desc" class="text-gray-600 mb-6 leading-relaxed">
+                        نوفر تشكيلة متكاملة من الأدوات المدرسية، الدفاتر، المحافظ، والكتب لجميع المستويات التعليمية بأسعار مناسبة وجودة ممتازة لنجاح أبنائكم.
+                    </p>
+                </div>
+                <a href="https://wa.me/212636573018" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-gray-100 hover:bg-green-500 hover:text-white text-gray-700 font-semibold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span class="orderBtnText" id="orderBtn2">اطلب أدواتك الآن</span>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 text-center">
+            <p id="footerText" class="mb-4">© 2026 جميع الحقوق محفوظة. خدمات الكاتب العمومي والأدوات المدرسية.</p>
+            <div class="flex justify-center gap-6 text-xl">
+                <a href="https://wa.me/212636573018" target="_blank" class="hover:text-green-400 transition"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Translation Logic script -->
+    <script>
+        let currentLang = 'ar';
+
+        const translations = {
+            ar: {
+                dir: 'rtl',
+                class: 'lang-ar',
+                btn: '<i class="fa-solid fa-globe"></i> Français',
+                heroTitle: 'الكاتب العمومي والأدوات المدرسية',
+                heroDesc: 'شريككم الموثوق لصياغة الوثائق القانونية والقضائية، وتوفير كافة المستلزمات المدرسية بجودة عالية.',
+                ctaText: 'تواصل معنا عبر واتساب',
+                srv1Title: 'تحرير الوثائق القانونية والقضائية',
+                srv1Desc: 'نقدم خدمات صياغة احترافية لجميع طلباتكم القانونية، الشكايات، العقود، والوثائق الموجهة للمحاكم والإدارات العمومية بكل دقة وسرية.',
+                srv2Title: 'بيع الأدوات والمستلزمات المدرسية',
+                srv2Desc: 'نوفر تشكيلة متكاملة من الأدوات المدرسية، الدفاتر، المحافظ، والكتب لجميع المستويات التعليمية بأسعار مناسبة وجودة ممتازة لنجاح أبنائكم.',
+                orderBtn1: 'اطلب وثيقتك الآن',
+                orderBtn2: 'اطلب أدواتك الآن',
+                footerText: '© 2026 جميع الحقوق محفوظة. خدمات الكاتب العمومي والأدوات المدرسية.'
+            },
+            fr: {
+                dir: 'ltr',
+                class: 'lang-fr',
+                btn: '<i class="fa-solid fa-globe"></i> العربية',
+                heroTitle: 'Écrivain Public & Fournitures Scolaires',
+                heroDesc: 'Votre partenaire de confiance pour la rédaction de documents juridiques et l\'approvisionnement en matériel scolaire de haute qualité.',
+                ctaText: 'Contactez-nous sur WhatsApp',
+                srv1Title: 'Rédaction de Documents Juridiques',
+                srv1Desc: 'Nous offrons des services de rédaction professionnelle pour vos demandes juridiques, plaintes, contrats et documents administratifs judiciaires avec rigueur et confidentialité.',
+                srv2Title: 'Vente de Fournitures Scolaires',
+                srv2Desc: 'Découvrez notre gamme complète de fournitures scolaires, cahiers, cartables et manuels pour tous les niveaux à des prix compétitifs pour la réussite de vos enfants.',
+                orderBtn1: 'Commandez votre document',
+                orderBtn2: 'Commandez vos fournitures',
+                footerText: '© 2026 Tous droits réservés. Services d\'Écrivain Public & Fournitures Scolaires.'
+            }
+        };
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'fr' : 'ar';
+            const data = translations[currentLang];
+            
+            // Apply Document Level properties
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = data.dir;
+            document.body.className = `${data.class} bg-gray-50 text-gray-800`;
+            
+            // Translate Content
+            document.getElementById('langBtn').innerHTML = data.btn;
+            document.getElementById('heroTitle').innerText = data.heroTitle;
+            document.getElementById('heroDesc').innerText = data.heroDesc;
+            document.getElementById('ctaText').innerText = data.ctaText;
+            document.getElementById('srv1Title').innerText = data.srv1Title;
+            document.getElementById('srv1Desc').innerText = data.srv1Desc;
+            document.getElementById('srv2Title').innerText = data.srv2Title;
+            document.getElementById('srv2Desc').innerText = data.srv2Desc;
+            document.getElementById('footerText').innerText = data.footerText;
+            
+            // Translate action buttons
+            document.body.classList.remove('lang-ar', 'lang-fr');
+            document.body.classList.add(data.class);
+
+            document.getElementById('orderBtn1').innerText = data.orderBtn1;
+            document.getElementById('orderBtn2').innerText = data.orderBtn2;
+        }
+    </script>
+</body>
+</html>
