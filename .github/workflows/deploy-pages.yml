@@ -20,7 +20,7 @@ jobs:
       - name: Prepare Pages content
         run: |
           mkdir -p public
-          cp index.html CNAME public/
+          cp index.html public/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v2
